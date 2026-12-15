@@ -248,6 +248,15 @@ def fetch_posts(email, password, feeds, tz, days_back=45, pages=4):
                 break  # feeds are newest-first; the rest are older
     posts = sorted(seen.values(), key=lambda p: p["posted"], reverse=True)
 
+    events = build_events(posts, tz)
+    post_list = [{"title": p["title"], "link": p["link"], "groups": ["district"] if len(p["groups"]) > 1 else p["groups"],
+                  "posted": p["posted"].astimezone(tz).isoformat(timespec="minutes")}
+                 for p in posts if p["posted"].astimezone(tz) >= cutoff]
+    return post_list, events
+
+
+def build_events(posts, tz):
+    """Turns posts ({id, title, posted, lines, groups, link}) into calendar events."""
     events = []
     for p in posts:
         posted = p["posted"].astimezone(tz).date()
@@ -271,7 +280,4 @@ def fetch_posts(email, password, feeds, tz, days_back=45, pages=4):
                 ev.update(start=d.isoformat(), end=(d + dt.timedelta(days=1)).isoformat(), allDay=True)
             ev["uid"] = f"ps-{p['id']}-{d.isoformat()}-{hashlib.md5(title.encode()).hexdigest()[:8]}"
             events.append(ev)
-    post_list = [{"title": p["title"], "link": p["link"], "groups": ["district"] if len(p["groups"]) > 1 else p["groups"],
-                  "posted": p["posted"].astimezone(tz).isoformat(timespec="minutes")}
-                 for p in posts if p["posted"].astimezone(tz) >= cutoff]
-    return post_list, events
+    return events
