@@ -26,6 +26,7 @@ ROOT = Path(__file__).resolve().parent
 CONFIG = json.loads((ROOT / "config.json").read_text())
 TZ = ZoneInfo(CONFIG["timezone"])
 OUT = ROOT / "docs"
+SNAPSHOT_MAX_DAYS = 21
 URL_RE = re.compile(r"https?://[^\s<>\"')\]]+")
 
 
@@ -163,19 +164,25 @@ def main():
             print(f"ParentSquare posts: {len(posts)} recent posts, {len(post_events)} dated items, {added} added to the calendar")
         except Exception as exc:
             problems.append(f"ParentSquare posts: {exc}")
-            print(f"ParentSquare posts failed: {exc}")
+            print(f"::error::ParentSquare posts failed: {exc}")
     else:
+        problems.append("ParentSquare posts: the PS_EMAIL / PS_PASSWORD secrets are not set")
         print("PS_EMAIL / PS_PASSWORD not set; skipping ParentSquare posts")
 
+    posts_ok = bool(posts)
     snap = ROOT / "posts_snapshot.json"
     if not posts and snap.exists():
-        # Until the automatic sign-in works, show a saved snapshot of posts.
+        # If the sign-in fails, fall back to a saved snapshot of posts, but
+        # only while it is recent enough to be useful.
         saved = json.loads(snap.read_text())
-        posts = saved["posts"]
-        added = merge_post_events(events, saved["events"])
-        problems = [x for x in problems if not x.startswith("ParentSquare posts")]
-        problems.append(f"ParentSquare posts (showing a snapshot from {saved['taken']} until the ParentSquare sign-in is set up)")
-        print(f"Using posts snapshot from {saved['taken']}: {len(posts)} posts, {added} events added")
+        taken = dt.datetime.strptime(saved["taken"], "%b %d, %Y").date()
+        if (today - taken).days <= SNAPSHOT_MAX_DAYS:
+            posts = saved["posts"]
+            added = merge_post_events(events, saved["events"])
+            problems.append(f"ParentSquare posts (showing posts saved on {saved['taken']})")
+            print(f"Using posts snapshot from {saved['taken']}: {len(posts)} posts, {added} events added")
+        else:
+            print(f"Posts snapshot from {saved['taken']} is too old; not using it")
 
     if not events:
         print("No events fetched; leaving the existing site untouched.", *problems, sep="\n")
@@ -201,6 +208,10 @@ def main():
     write_ics(ordered)
     (OUT / ".nojekyll").write_text("")
     print(f"Wrote {len(ordered)} events. Problems: {problems or 'none'}")
+    gh_out = os.environ.get("GITHUB_OUTPUT")
+    if gh_out:  # lets the workflow flag a failed ParentSquare sign-in
+        with open(gh_out, "a") as f:
+            f.write(f"posts_ok={'true' if posts_ok else 'false'}\n")
 
 
 STOP = {"the", "a", "an", "of", "at", "and", "for", "to", "in", "on", "day", "reminder", "cps", "wj", "wjjms", "jjis"}
