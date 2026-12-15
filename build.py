@@ -4,7 +4,8 @@
 Pulls events from:
   * the district's and schools' public Google calendars (no login needed), and
   * the ParentSquare calendar subscription feeds (private link; the token comes
-    from the PS_CALENDAR_TOKEN environment variable / GitHub secret).
+    from the PS_CALENDAR_TOKEN environment variable / GitHub secret), and
+  * posts_feed.json: ParentSquare posts read from the notification emails.
 Writes docs/index.html, docs/events.json and docs/calendar.ics.
 """
 import base64
@@ -26,6 +27,8 @@ ROOT = Path(__file__).resolve().parent
 CONFIG = json.loads((ROOT / "config.json").read_text())
 TZ = ZoneInfo(CONFIG["timezone"])
 OUT = ROOT / "docs"
+POSTS_DAYS = 45
+FEED_MAX_AGE_DAYS = 3
 URL_RE = re.compile(r"https?://[^\s<>\"')\]]+")
 
 
@@ -153,30 +156,23 @@ def main():
         print("PS_CALENDAR_TOKEN not set; skipping ParentSquare feeds")
 
     posts = []
-    email = os.environ.get("PS_EMAIL", "").strip()
-    password = os.environ.get("PS_PASSWORD", "")
-    if email and password:
-        try:
-            import ps_posts
-            posts, post_events = ps_posts.fetch_posts(email, password, CONFIG["parentsquare_feeds"], TZ)
-            added = merge_post_events(events, post_events)
-            print(f"ParentSquare posts: {len(posts)} recent posts, {len(post_events)} dated items, {added} added to the calendar")
-        except Exception as exc:
-            problems.append(f"ParentSquare posts: {exc}")
-            print(f"ParentSquare posts failed: {exc}")
+    posts_ok = False
+    feed_path = ROOT / "posts_feed.json"
+    if feed_path.exists():
+        # Filled daily from ParentSquare's notification emails (email_posts.py).
+        feed = json.loads(feed_path.read_text())
+        updated = dt.datetime.fromisoformat(feed["updated"])
+        age = (dt.datetime.now(TZ) - updated).days
+        cutoff = (today - dt.timedelta(days=POSTS_DAYS)).isoformat()
+        posts = [p for p in feed["posts"] if p["posted"][:10] >= cutoff]
+        post_events = sorted(feed["events"], key=lambda e: e.get("posted", ""), reverse=True)
+        added = merge_post_events(events, post_events)
+        posts_ok = age <= FEED_MAX_AGE_DAYS
+        if not posts_ok:
+            problems.append(f"ParentSquare posts (last read from email on {updated:%b %-d})")
+        print(f"ParentSquare posts from email (updated {feed['updated']}): {len(posts)} posts, {added} events added")
     else:
-        print("PS_EMAIL / PS_PASSWORD not set; skipping ParentSquare posts")
-
-    snap = ROOT / "posts_snapshot.json"
-    if not posts and snap.exists():
-        # Until the automatic sign-in works, show a saved snapshot of posts.
-        saved = json.loads(snap.read_text())
-        posts = saved["posts"]
-        added = merge_post_events(events, saved["events"])
-        problems = [x for x in problems if not x.startswith("ParentSquare posts")]
-        problems.append(f"ParentSquare posts (showing a snapshot from {saved['taken']} until the ParentSquare sign-in is set up)")
-        print(f"Using posts snapshot from {saved['taken']}: {len(posts)} posts, {added} events added")
-
+        problems.append("ParentSquare posts: posts_feed.json is missing")
     if not events:
         print("No events fetched; leaving the existing site untouched.", *problems, sep="\n")
         sys.exit(1)
@@ -201,6 +197,10 @@ def main():
     write_ics(ordered)
     (OUT / ".nojekyll").write_text("")
     print(f"Wrote {len(ordered)} events. Problems: {problems or 'none'}")
+    gh_out = os.environ.get("GITHUB_OUTPUT")
+    if gh_out:  # lets the workflow flag a failed ParentSquare sign-in
+        with open(gh_out, "a") as f:
+            f.write(f"posts_ok={'true' if posts_ok else 'false'}\n")
 
 
 STOP = {"the", "a", "an", "of", "at", "and", "for", "to", "in", "on", "day", "reminder", "cps", "wj", "wjjms", "jjis"}

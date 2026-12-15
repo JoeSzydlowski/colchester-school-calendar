@@ -23,20 +23,24 @@ jobs:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - name: Build calendar from school feeds
+        id: build
         env:
           PS_CALENDAR_TOKEN: ${{ secrets.PS_CALENDAR_TOKEN }}
-          PS_EMAIL: ${{ secrets.PS_EMAIL }}
-          PS_PASSWORD: ${{ secrets.PS_PASSWORD }}
         run: python build.py
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: docs
       - id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
+      - name: Flag stale ParentSquare posts
+        if: steps.build.outputs.posts_ok == 'false'
+        run: |
+          echo "::error::The site was updated, but ParentSquare posts have not been read from email for over 3 days. Check the daily scheduled task in Claude."
+          exit 1
