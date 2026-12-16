@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-15T10:26-05:00",
+ "updated": "2026-12-15T19:37-05:00",
  "posts": [
+  {
+   "id": "100378453",
+   "title": "Reminder: Your Voice Matters – 2027–2028 Budget Survey",
+   "link": "https://www.parentsquare.com/feeds/100378453",
+   "groups": [
+    "district"
+   ],
+   "posted": "2026-12-15T19:03-05:00"
+  },
+  {
+   "id": "100355328",
+   "title": "Friday Robotics Fun",
+   "link": "https://www.parentsquare.com/feeds/100355328",
+   "groups": [
+    "wjjms"
+   ],
+   "posted": "2026-12-15T16:46-05:00"
+  },
+  {
+   "id": "100252030",
+   "title": "🎶Band Rehearsal tomorrow! (Wed 12/16) 🎺🎷🪈🥁",
+   "link": "https://www.parentsquare.com/feeds/100252030",
+   "groups": [
+    "jjis"
+   ],
+   "posted": "2026-12-15T16:00-05:00"
+  },
+  {
+   "id": "100294886",
+   "title": "A Message from our Administrators",
+   "link": "https://www.parentsquare.com/feeds/100294886",
+   "groups": [
+    "wjjms"
+   ],
+   "posted": "2026-12-15T14:30-05:00"
+  },
   {
    "id": "99892893",
    "title": "Weekly Update 12/7 - 12/11",
@@ -634,6 +670,38 @@
    "uid": "ps-98191789-2026-12-16-775b4d6e"
   },
   {
+   "title": "is a Day 2. We have full band rehearsal!",
+   "groups": [
+    "jjis"
+   ],
+   "link": "https://www.parentsquare.com/feeds/100252030",
+   "via": "post",
+   "postTitle": "🎶Band Rehearsal tomorrow! (Wed 12/16) 🎺🎷🪈🥁",
+   "posted": "2026-12-15T16:00-05:00",
+   "location": null,
+   "info": null,
+   "start": "2026-12-16",
+   "end": "2026-12-17",
+   "allDay": true,
+   "uid": "ps-100252030-2026-12-16-d661e5fc"
+  },
+  {
+   "title": "🎶Band Rehearsal (Wed 12/16) 🎺🎷🪈🥁",
+   "groups": [
+    "jjis"
+   ],
+   "link": "https://www.parentsquare.com/feeds/100252030",
+   "via": "post",
+   "postTitle": "🎶Band Rehearsal tomorrow! (Wed 12/16) 🎺🎷🪈🥁",
+   "posted": "2026-12-15T16:00-05:00",
+   "location": null,
+   "info": null,
+   "start": "2026-12-16",
+   "end": "2026-12-17",
+   "allDay": true,
+   "uid": "ps-100252030-2026-12-16-fbb160da"
+  },
+  {
    "title": "Winter Chorus Concert, @ BA",
    "groups": [
     "wjjms"
@@ -744,6 +812,22 @@
    "end": "2026-12-19",
    "allDay": true,
    "uid": "ps-99659242-2026-12-18-dc821ed8"
+  },
+  {
+   "title": "The time will be 2-3:30 in the Innovations room, Friday December 18th",
+   "groups": [
+    "wjjms"
+   ],
+   "link": "https://www.parentsquare.com/feeds/100355328",
+   "via": "post",
+   "postTitle": "Friday Robotics Fun",
+   "posted": "2026-12-15T16:46-05:00",
+   "location": null,
+   "info": null,
+   "start": "2026-12-18T14:00-05:00",
+   "end": "2026-12-18T15:30-05:00",
+   "allDay": false,
+   "uid": "ps-100355328-2026-12-18-8f526a10"
   },
   {
    "title": "½ Day",
