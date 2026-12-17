@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-15T19:37-05:00",
+ "updated": "2026-12-16T19:38-05:00",
  "posts": [
+  {
+   "id": "100448456",
+   "title": "🎶Day 3 Band Lessons tomorrow! (Thurs 12/17)",
+   "link": "https://www.parentsquare.com/feeds/100448456",
+   "groups": [
+    "jjis"
+   ],
+   "posted": "2026-12-16T16:00-05:00"
+  },
+  {
+   "id": "98213967",
+   "title": "Special Drop-off Procedures for ALL Students Tomorrow - December 17 (Thursday)",
+   "link": "https://www.parentsquare.com/feeds/98213967",
+   "groups": [
+    "wjjms"
+   ],
+   "posted": "2026-12-16T10:11-05:00"
+  },
+  {
+   "id": "100413648",
+   "title": "Waituntil8th interest and information",
+   "link": "https://www.parentsquare.com/feeds/100413648",
+   "groups": [
+    "jjis"
+   ],
+   "posted": "2026-12-16T09:23-05:00"
+  },
   {
    "id": "100378453",
    "title": "Reminder: Your Voice Matters – 2027–2028 Budget Survey",
@@ -750,6 +777,22 @@
    "uid": "ps-99357381-2026-12-17-775b4d6e"
   },
   {
+   "title": "Special Drop-off Procedures for ALL Students - December 17 (Thursday)",
+   "groups": [
+    "wjjms"
+   ],
+   "link": "https://www.parentsquare.com/feeds/98213967",
+   "via": "post",
+   "postTitle": "Special Drop-off Procedures for ALL Students Tomorrow - December 17 (Thursday)",
+   "posted": "2026-12-16T10:11-05:00",
+   "location": null,
+   "info": null,
+   "start": "2026-12-17",
+   "end": "2026-12-18",
+   "allDay": true,
+   "uid": "ps-98213967-2026-12-17-343c5a8c"
+  },
+  {
    "title": "Special Drop-off for ALL WJ Students on December 17th",
    "groups": [
     "wjjms"
@@ -764,6 +807,22 @@
    "end": "2026-12-18",
    "allDay": true,
    "uid": "ps-99357381-2026-12-17-e627ae1d"
+  },
+  {
+   "title": "🎶Day 3 Band Lessons (Thurs 12/17)",
+   "groups": [
+    "jjis"
+   ],
+   "link": "https://www.parentsquare.com/feeds/100448456",
+   "via": "post",
+   "postTitle": "🎶Day 3 Band Lessons tomorrow! (Thurs 12/17)",
+   "posted": "2026-12-16T16:00-05:00",
+   "location": null,
+   "info": null,
+   "start": "2026-12-17",
+   "end": "2026-12-18",
+   "allDay": true,
+   "uid": "ps-100448456-2026-12-17-95a7f360"
   },
   {
    "title": "Winter Band Concert, @ BA",
