@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-21T19:37-05:00",
+ "updated": "2026-12-22T19:37-05:00",
  "posts": [
+  {
+   "id": "100968784",
+   "title": "Happy holidays",
+   "link": "https://www.parentsquare.com/feeds/100968784",
+   "groups": [
+    "jjis"
+   ],
+   "posted": "2026-12-22T14:14-05:00"
+  },
+  {
+   "id": "100963325",
+   "title": "BA Carolers and BA Jazz Band",
+   "link": "https://www.parentsquare.com/feeds/100963325",
+   "groups": [
+    "jjis"
+   ],
+   "posted": "2026-12-22T13:01-05:00"
+  },
+  {
+   "id": "100959667",
+   "title": "Ski Club Updates and Reminders",
+   "link": "https://www.parentsquare.com/feeds/100959667",
+   "groups": [
+    "district"
+   ],
+   "posted": "2026-12-22T11:46-05:00"
+  },
+  {
+   "id": "100956259",
+   "title": "Puma Weekly - December 22, 2026",
+   "link": "https://www.parentsquare.com/feeds/100956259",
+   "groups": [
+    "wjjms"
+   ],
+   "posted": "2026-12-22T11:30-05:00"
+  },
+  {
+   "id": "100308687",
+   "title": "Happy Holidays, Colchester Public Schools Families!",
+   "link": "https://www.parentsquare.com/feeds/100308687",
+   "groups": [
+    "district"
+   ],
+   "posted": "2026-12-22T07:00-05:00"
+  },
   {
    "id": "100915545",
    "title": "JANUARY 2027 BREAKFAST AND LUNCH MENUS - HAPPY HOLIDAYS TO YOU AND YOUR FAMILY!!",
@@ -1105,6 +1150,22 @@
    "uid": "ps-100297360-2026-12-22-6978c7e4"
   },
   {
+   "title": "Shortened Day - dismissal",
+   "groups": [
+    "wjjms"
+   ],
+   "link": "https://www.parentsquare.com/feeds/100956259",
+   "via": "post",
+   "postTitle": "Puma Weekly - December 22, 2026",
+   "posted": "2026-12-22T11:30-05:00",
+   "location": null,
+   "info": null,
+   "start": "2026-12-22T10:50-05:00",
+   "end": "2026-12-22T11:50-05:00",
+   "allDay": false,
+   "uid": "ps-100956259-2026-12-22-6978c7e4"
+  },
+  {
    "title": "Break",
    "groups": [
     "jjis"
@@ -1199,6 +1260,22 @@
    "end": "2026-12-24",
    "allDay": true,
    "uid": "ps-100297360-2026-12-23-a7df2a33"
+  },
+  {
+   "title": "Winter Break - No School",
+   "groups": [
+    "wjjms"
+   ],
+   "link": "https://www.parentsquare.com/feeds/100956259",
+   "via": "post",
+   "postTitle": "Puma Weekly - December 22, 2026",
+   "posted": "2026-12-22T11:30-05:00",
+   "location": null,
+   "info": null,
+   "start": "2026-12-23",
+   "end": "2026-12-24",
+   "allDay": true,
+   "uid": "ps-100956259-2026-12-23-a7df2a33"
   },
   {
    "title": "Break, Christmas Eve",
@@ -1313,6 +1390,22 @@
    "uid": "ps-100297360-2027-01-03-a7df2a33"
   },
   {
+   "title": "Winter Break - No School",
+   "groups": [
+    "wjjms"
+   ],
+   "link": "https://www.parentsquare.com/feeds/100956259",
+   "via": "post",
+   "postTitle": "Puma Weekly - December 22, 2026",
+   "posted": "2026-12-22T11:30-05:00",
+   "location": null,
+   "info": null,
+   "start": "2027-01-03",
+   "end": "2027-01-04",
+   "allDay": true,
+   "uid": "ps-100956259-2027-01-03-a7df2a33"
+  },
+  {
    "title": "First day back from Break",
    "groups": [
     "wjjms"
@@ -1327,6 +1420,22 @@
    "end": "2027-01-05",
    "allDay": true,
    "uid": "ps-100297360-2027-01-04-1d1698fa"
+  },
+  {
+   "title": "First day back from Break",
+   "groups": [
+    "wjjms"
+   ],
+   "link": "https://www.parentsquare.com/feeds/100956259",
+   "via": "post",
+   "postTitle": "Puma Weekly - December 22, 2026",
+   "posted": "2026-12-22T11:30-05:00",
+   "location": null,
+   "info": null,
+   "start": "2027-01-04",
+   "end": "2027-01-05",
+   "allDay": true,
+   "uid": "ps-100956259-2027-01-04-1d1698fa"
   },
   {
    "title": "Ski Club Trip 1",
@@ -1345,6 +1454,22 @@
    "uid": "ps-100297360-2027-01-08-0b5dd8a5"
   },
   {
+   "title": "Ski Club Trip 1",
+   "groups": [
+    "wjjms"
+   ],
+   "link": "https://www.parentsquare.com/feeds/100956259",
+   "via": "post",
+   "postTitle": "Puma Weekly - December 22, 2026",
+   "posted": "2026-12-22T11:30-05:00",
+   "location": null,
+   "info": null,
+   "start": "2027-01-08",
+   "end": "2027-01-09",
+   "allDay": true,
+   "uid": "ps-100956259-2027-01-08-0b5dd8a5"
+  },
+  {
    "title": "MathCounts trip",
    "groups": [
     "wjjms"
@@ -1359,6 +1484,22 @@
    "end": "2027-01-14",
    "allDay": true,
    "uid": "ps-100297360-2027-01-13-f98dd7d8"
+  },
+  {
+   "title": "MathCounts trip",
+   "groups": [
+    "wjjms"
+   ],
+   "link": "https://www.parentsquare.com/feeds/100956259",
+   "via": "post",
+   "postTitle": "Puma Weekly - December 22, 2026",
+   "posted": "2026-12-22T11:30-05:00",
+   "location": null,
+   "info": null,
+   "start": "2027-01-13",
+   "end": "2027-01-14",
+   "allDay": true,
+   "uid": "ps-100956259-2027-01-13-f98dd7d8"
   },
   {
    "title": "Project O trip",
@@ -1377,6 +1518,22 @@
    "uid": "ps-100297360-2027-01-13-94cc5bf8"
   },
   {
+   "title": "Project O trip",
+   "groups": [
+    "wjjms"
+   ],
+   "link": "https://www.parentsquare.com/feeds/100956259",
+   "via": "post",
+   "postTitle": "Puma Weekly - December 22, 2026",
+   "posted": "2026-12-22T11:30-05:00",
+   "location": null,
+   "info": null,
+   "start": "2027-01-13",
+   "end": "2027-01-14",
+   "allDay": true,
+   "uid": "ps-100956259-2027-01-13-94cc5bf8"
+  },
+  {
    "title": "Shortened Day - dismissal",
    "groups": [
     "wjjms"
@@ -1391,6 +1548,22 @@
    "end": "2027-01-15T11:50-05:00",
    "allDay": false,
    "uid": "ps-100297360-2027-01-15-6978c7e4"
+  },
+  {
+   "title": "Shortened Day - dismissal",
+   "groups": [
+    "wjjms"
+   ],
+   "link": "https://www.parentsquare.com/feeds/100956259",
+   "via": "post",
+   "postTitle": "Puma Weekly - December 22, 2026",
+   "posted": "2026-12-22T11:30-05:00",
+   "location": null,
+   "info": null,
+   "start": "2027-01-15T10:50-05:00",
+   "end": "2027-01-15T11:50-05:00",
+   "allDay": false,
+   "uid": "ps-100956259-2027-01-15-6978c7e4"
   },
   {
    "title": "Dr. Martin Luther King, Jr. Day - No School",
@@ -1409,6 +1582,22 @@
    "uid": "ps-100297360-2027-01-18-d083bab0"
   },
   {
+   "title": "Dr. Martin Luther King, Jr. Day - No School",
+   "groups": [
+    "wjjms"
+   ],
+   "link": "https://www.parentsquare.com/feeds/100956259",
+   "via": "post",
+   "postTitle": "Puma Weekly - December 22, 2026",
+   "posted": "2026-12-22T11:30-05:00",
+   "location": null,
+   "info": null,
+   "start": "2027-01-18",
+   "end": "2027-01-19",
+   "allDay": true,
+   "uid": "ps-100956259-2027-01-18-d083bab0"
+  },
+  {
    "title": "End of Quarter 2",
    "groups": [
     "wjjms"
@@ -1425,6 +1614,22 @@
    "uid": "ps-100297360-2027-01-20-a324a3bc"
   },
   {
+   "title": "End of Quarter 2",
+   "groups": [
+    "wjjms"
+   ],
+   "link": "https://www.parentsquare.com/feeds/100956259",
+   "via": "post",
+   "postTitle": "Puma Weekly - December 22, 2026",
+   "posted": "2026-12-22T11:30-05:00",
+   "location": null,
+   "info": null,
+   "start": "2027-01-20",
+   "end": "2027-01-21",
+   "allDay": true,
+   "uid": "ps-100956259-2027-01-20-a324a3bc"
+  },
+  {
    "title": "Ski Club Trip 2",
    "groups": [
     "wjjms"
@@ -1439,6 +1644,22 @@
    "end": "2027-01-23",
    "allDay": true,
    "uid": "ps-100297360-2027-01-22-26cb188b"
+  },
+  {
+   "title": "Ski Club Trip 2",
+   "groups": [
+    "wjjms"
+   ],
+   "link": "https://www.parentsquare.com/feeds/100956259",
+   "via": "post",
+   "postTitle": "Puma Weekly - December 22, 2026",
+   "posted": "2026-12-22T11:30-05:00",
+   "location": null,
+   "info": null,
+   "start": "2027-01-22",
+   "end": "2027-01-23",
+   "allDay": true,
+   "uid": "ps-100956259-2027-01-22-26cb188b"
   },
   {
    "title": "Book Fair Visit Day",
@@ -1471,6 +1692,22 @@
    "end": "2027-01-30",
    "allDay": true,
    "uid": "ps-100297360-2027-01-29-b06a0603"
+  },
+  {
+   "title": "Ski Club Trip 3",
+   "groups": [
+    "wjjms"
+   ],
+   "link": "https://www.parentsquare.com/feeds/100956259",
+   "via": "post",
+   "postTitle": "Puma Weekly - December 22, 2026",
+   "posted": "2026-12-22T11:30-05:00",
+   "location": null,
+   "info": null,
+   "start": "2027-01-29",
+   "end": "2027-01-30",
+   "allDay": true,
+   "uid": "ps-100956259-2027-01-29-b06a0603"
   }
  ]
 }
